@@ -1,0 +1,11 @@
+[project]
+name = "ai-agent"
+version = "0.1.0"
+description = "A demo project showing how to use handoffs in Agents SDK for seamless multi-agent coordination."
+authors: [{name: "Rida Fatima"}]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "openai-agents>=0.2.8",
+    "python-decouple>=3.8",
+]
